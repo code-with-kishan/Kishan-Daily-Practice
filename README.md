@@ -531,3 +531,5 @@ and also I will add daily solution of DSA que
 
 **Day 266** (2026-12-20): Keep iterating, keep improving! 🔄
 
+**Day 267** (2026-12-21): Algorithms are the language of problem solving! 🧠
+
